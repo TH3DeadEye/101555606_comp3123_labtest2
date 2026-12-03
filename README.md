@@ -7,7 +7,7 @@ Search any city and it shows the current temperature, conditions, and icon, plus
 COMP 3123 Lab Test 2.
 
 - Live app: _add Vercel link here_
-- Repo: _add GitHub link here_
+- Repo: https://github.com/TH3DeadEye/101555606_comp3123_labtest2
 
 ## API
 
